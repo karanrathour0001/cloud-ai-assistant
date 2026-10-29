@@ -19,3 +19,5 @@ DevOps and AI application development.
 - Git and GitHub setup completed
 - Learning branches and pull requests
 - Next: Azure cloud deployment
+
+Learning focus: Azure
